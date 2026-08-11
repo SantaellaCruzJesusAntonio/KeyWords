@@ -1,0 +1,47 @@
+# =========================
+# SISTEMA OPERATIVO (macOS)
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# ENTORNO VIRTUAL Y PYTHON (Backend)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.pytest_cache/
+
+# =========================
+# DEPENDENCIAS NODE / REACT (Frontend)
+# =========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# =========================
+# VARIABLES DE ENTORNO Y SECRETOS (Seguridad)
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDEs Y EDITORES DE CÓDIGO
+# =========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# =========================
+# LOGS Y BASES DE DATOS LOCALES
+# =========================
+*.log
+mongo_data/
